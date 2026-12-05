@@ -9,3 +9,12 @@ Arduino Uno-based lighting controller with eight LEDs, ten programmed patterns, 
 - Circuit and hardware references: `images/`
 
 Verify resistor values and pin connections against the supplied circuit diagram before wiring.
+
+## Pin Mapping
+
+| Component / signal | Arduino Uno pin |
+|---|---:|
+| LED channels 1–8 | D2–D9 (one GPIO per LED) |
+| Push-button input | D10 (INPUT_PULLUP; button switches to GND) |
+
+Use a suitable current-limiting resistor in series with each LED. The pin assignments match the sketch in `src/`.
