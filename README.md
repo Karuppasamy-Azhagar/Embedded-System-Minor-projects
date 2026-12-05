@@ -25,3 +25,16 @@ Each project folder contains a README, Arduino sketch in `src/`, original report
 
 ## Author
 **Karuppasamy Azhagar** — [GitHub](https://github.com/Karuppasamy-Azhagar)
+
+## Source-Code Pin Mapping Summary
+
+The following pin assignments are extracted from the four Arduino sketches in the project folders.
+
+| Project | Pin mapping from source |
+|---|---|
+| Programmable LED Pattern Controller | LEDs D2–D9; push button D10 (INPUT_PULLUP) |
+| LCD Embedded Status Display | I²C LCD SDA A4, SCL A5; LCD address `0x27` |
+| Arduino Motor and Actuator Control | L298N IN3 D10, IN4 D11; forward button D2, reverse button D3 (INPUT_PULLUP) |
+| Embedded Multi-Mode Control Panel | LEDs D2–D9; mode button D10; L298N IN3 D11, IN4 D12; I²C LCD SDA A4, SCL A5, address `0x27` |
+
+These are source-code assignments for an Arduino Uno-style board. The motor-control sketch does not assign an enable pin in firmware; confirm the L298N enable/jumper arrangement from the original circuit before wiring.
